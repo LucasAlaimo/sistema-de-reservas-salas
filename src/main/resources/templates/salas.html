@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Salas de ensayo</title>
+</head>
+<body>
+    <main>
+        <h1>Nuestras salas de ensayo</h1>
+        <ul>
+            <li th:each="nombre : ${salas}" th:text="${nombre}"></li>
+        </ul>
+        <a th:href="@{/}">Volver al inicio</a> 
+    </main>
+</body>
+</html>

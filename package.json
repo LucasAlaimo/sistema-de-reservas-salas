@@ -1,0 +1,20 @@
+{
+  "name": "sistema-de-reservas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "styles:build": "sass --no-source-map src/main/scss/estilos.scss src/main/resources/static/css/estilos.css",
+    "styles:watch": "sass --watch --no-source-map src/main/scss/estilos.scss:src/main/resources/static/css/estilos.css"
+  },
+  
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}

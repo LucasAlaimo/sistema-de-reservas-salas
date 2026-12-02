@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crear cuenta | Salas de ensayo</title>
+</head>
+<body>
+    <main>
+        <h1>Crear cuenta</h1>
+
+        <p th:if="${error}" th:text="${error}" role="alert"></p>
+        <p th:if="${exito}" th:text="${exito}" role="status"></p>
+
+        <form th:action="@{/registro}" method="post">
+            <p>
+                <label for="nombre">Nombre</label><br>
+                <input id="nombre" name="nombre" type="text" autocomplete="name"
+                       maxlength="100" th:value="${nombre}" required>
+            </p>
+
+            <p>
+                <label for="email">Correo electrónico</label><br>
+                <input id="email" name="email" type="email" autocomplete="email"
+                       maxlength="254" th:value="${email}" required>
+            </p>
+
+            <p>
+                <label for="password">Contraseña (mínimo 12 caracteres)</label><br>
+                <input id="password" name="password" type="password"
+                       autocomplete="new-password" minlength="12" required>
+            </p>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+
+        <p><a th:href="@{/}">Volver al inicio</a></p>
+    </main>
+</body>
+</html>
