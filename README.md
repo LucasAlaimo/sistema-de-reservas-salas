@@ -1,8 +1,8 @@
 # Sistema de reservas de salas de ensayo
 
-Proyecto de práctica y portfolio desarrollado para un local de ensayo ficticio. La aplicación ya permite crear una cuenta, iniciar sesión y consultar cuatro salas. El objetivo de la próxima etapa es que una banda pueda elegir fecha y horario, solicitar una sala disponible y consultar la respuesta del administrador.
+Proyecto de práctica. La aplicación ya permite crear una cuenta, iniciar sesión y consultar cuatro salas. El objetivo de la próxima etapa es que un usuario pueda elegir fecha y horario, solicitar una sala disponible y consultar la respuesta del administrador.
 
-[Ver la aplicación en alwaysdata](https://still.alwaysdata.net/reservas/)
+Enlace: https://still.alwaysdata.net/reservas/
 
 ## Recorrido disponible
 
